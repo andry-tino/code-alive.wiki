@@ -2,6 +2,7 @@
     - [About the project](About)
     - [Prototype implementation details](Prototype)
         - [Architecture](Architecture)
+            - [Simplifications](Simplifications)
         - [Target code parsing](Parsing)
         - [Renderer](Renderer)
     - [Resources](Resources)
