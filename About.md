@@ -10,4 +10,11 @@ Building a minimal working prototype of an application able to provide a new vis
 ## Why
 The reason is not yet 100% clear. The real point here is to push the boundaries of the current state of technology and provide a different, alternative way of representing code as it runs. The big picture is not totally defined, so the main reason is to investigate new visual paradigms for the sake of knowledge. That being said, a few important achievements have been identified:
 
-- Visualizing code as it runs in a way different from what programmers are used to. No more linear representation
+- Visualizing code as it runs in a way different from what programmers are used to. No more linear representation via debuggers, line tools, logging etc. We want to remove text and see code in a different way.
+- The new visualization should be in 3D in order to enable future immersive scenarios like virtual reality and HoloLens. This can potentially generate value in different forms.
+
+## How
+A few things:
+
+- Objects as cells. The new visualization paradigm should visualize class instances as cells interacting together.
+- Connections between cells should represent data exchanged between classes: properties, value assignments, events, etc.
