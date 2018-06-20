@@ -1,4 +1,4 @@
-- [About the project](about.md)
+- [About the project](about)
 - [Prototype implementation details](prototype.md)
     - [Architecture](arch.md)
     - [Target code parsing](parsing.md)
