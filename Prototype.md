@@ -1,0 +1,1 @@
+This page provides details about the implementation guidelines for the hackathon about the first prototype.
