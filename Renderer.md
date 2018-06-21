@@ -17,7 +17,9 @@ We identify these shapes:
 The correspondence could be:
 
 | Shape         | Programming construct | Description  |
-| ------------- |:---------------------:| ------------:|
-| Cell          | Object (instance)     | Some stuff |
-| Interaction   | Member call           | Some stuff |
-| Signal        | Object                | Some stuff |
+|:-------------:|:---------------------:| ------------:|
+| Cell          | Object (instance)     | Every instance of an object is represented by a cell |
+| Interaction   | Member call           | Calling a method is like establishing a communication channel |
+| Signal        | Argument              | Arguments can be seen as the data exchanged between cells |
+
+This is a basic proposal.
