@@ -6,3 +6,16 @@ In order to meet the bar of the hackathon, the idea is to develop a prototype wh
 1. Low level of complexity. The code should have simple interactions and we will render basic elements.
 2. Limited amount of components. It means a finite and small set of components (instances) in the program.
 3. Basic syntax constructs in order to guarantee higher level of simplicity in both rendering and parsing.
+
+## Target source
+A source code meeting the fore-mentioned criteria might be the following:
+
+```c#
+public class Program {
+    public static void Main() {
+        // Todo
+    }
+}
+```
+
+This is still a proposal.
