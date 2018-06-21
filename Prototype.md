@@ -20,6 +20,7 @@ public class Program {
 public class Person {
     private string name;
     private string surname;
+    private Instrument instrument;
 
     public Person() {
     }
@@ -32,6 +33,33 @@ public class Person {
     public string Surname {
         get { return this.surname; }
         set { this.surname = value; }
+    }
+
+    public Instrument Instrument {
+        get { return this.instrument; }
+        set { this.instrument = value; }
+    }
+
+    public void Play() {
+        if (this.instrument != null) {
+            this.instrument.Play();
+        }
+    }
+}
+
+public class Instrument {
+    private string name;
+
+    public Instrument() {
+    }
+
+    public string Name {
+        get { return this.name; }
+        set { this.name = value; }
+    }
+
+    public string Play() {
+        return "Ding Ding Dong";
     }
 }
 ```
