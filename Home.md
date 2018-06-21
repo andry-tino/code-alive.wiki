@@ -9,4 +9,5 @@ Following the help sections available in the wiki:
         - [Simplifications](Simplifications)
     - [Target code parsing](Parsing)
     - [Renderer](Renderer)
+    - [Challenges](Challenges)
 - [Resources](Resources)
