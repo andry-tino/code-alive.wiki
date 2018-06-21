@@ -16,6 +16,24 @@ public class Program {
         // Todo
     }
 }
+
+public class Person {
+    private string name;
+    private string surname;
+
+    public Person() {
+    }
+
+    public string Name {
+        get { return this.name; }
+        set { this.name = value; }
+    }
+
+    public string Surname {
+        get { return this.surname; }
+        set { this.surname = value; }
+    }
+}
 ```
 
 This is still a proposal.
