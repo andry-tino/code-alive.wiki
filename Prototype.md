@@ -1,1 +1,8 @@
 This page provides details about the implementation guidelines for the hackathon about the first prototype.
+
+## Single case oriented development
+In order to meet the bar of the hackathon, the idea is to develop a prototype which is able to handle the representation of one precise source code. The choice of the target source on which the prototype will basically be tailored should be made according to the following criteria:
+
+1. Low level of complexity. The code should have simple interactions and we will render basic elements.
+2. Limited amount of components. It means a finite and small set of components (instances) in the program.
+3. Basic syntax constructs in order to guarantee higher level of simplicity in both rendering and parsing.
