@@ -1,6 +1,7 @@
 This page describes the major problems that will be faced while implementing the prototype.
 
 - **WCF + Unity** It is necessary to expose an HTTP endpoint to access the renderer layer and send events there. In order to do so the most immediate solution is to be able to expose a web service endpoint when running the renderer.
+    - [How to communicate with a Unity application via WCF?](https://stackoverflow.com/questions/50995438/how-to-communicate-with-a-unity-application-via-wcf)
 - **Shaping components** We need to render representations of class instances and other visuals. We need to understand what kind of visualization is the best in terms of balancing the following criteria:
     - Simplicity of implementation.
     - Graphic appealing.
