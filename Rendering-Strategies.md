@@ -9,6 +9,11 @@ The final rendering should at least keep into account the following conditions:
 - Instances of different classes should look different.
 - Different instances of the same class should look _similar_. The definition of similar is to be further worked on.
 
+### Proposals
 A possible representation meeting the requirements can be:
 
-> For the sake of simplicity, cells can be rendered as polyhedra. The number of vertices is determined by the number of fields the class has. If the class has a number of fields lower than 3, then a sphere is used.
+> For the sake of simplicity, cells can be rendered as polyhedra whose surface is transparent and having, at the center, a glowing sphere. The number of vertices is determined by the number of fields the class has. If the class has a number of fields lower than 3, then a sphere is used.
+
+A more advanced proposal can be:
+
+> Cells are represented by star-tree where the leaves are the fields of the class. The structure is enveloped in a transparent membrane whose shape depends on the number and types of fields.
