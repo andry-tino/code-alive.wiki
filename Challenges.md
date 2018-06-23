@@ -6,6 +6,7 @@ This page describes the major problems that will be faced while implementing the
     - Simplicity of implementation.
     - Graphic appealing.
     - Future extensibility.
+- **Synchronization** We have two domains: the program running and a scene being rendered. The scene should reflect at any time the current state of the program. However a program can run tremendously fast and the 3D representation is meant for humans to grasp the interactions in the program. Therefore the program run must be slown down so that the scene is updated at a speed which is manageable by the human eye.
 - **Camera handling and user interaction** As the livecode is displayed, we need to find the cheapest and well effective way to show the representations on screen by answering these questions:
     - What ambient do we use? Background? Black?
     - Do we have a fixed camera zooming out as more components are added and the graphics grow?
