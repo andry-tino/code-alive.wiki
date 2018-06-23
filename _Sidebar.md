@@ -5,5 +5,6 @@
             - [Simplifications](Simplifications)
         - [Target code parsing](Parsing)
         - [Renderer](Renderer)
+            - [Rendering strategies](RenderingStrategies)
         - [Challenges](Challenges)
     - [Resources](Resources)
