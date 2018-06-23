@@ -14,7 +14,7 @@ A possible representation meeting the requirements can be:
 
 > For the sake of simplicity, cells can be rendered as polyhedra whose surface is transparent and having, at the center, a glowing sphere. The number of vertices is determined by the number of fields the class has. If the class has a number of fields lower than 3, then a sphere is used.
 
-The problem that needs solved is [Algorithms for building convex hulls](https://en.wikipedia.org/wiki/Convex_hull).
+The problem that needs solved is [Algorithms for building convex hulls](https://en.wikipedia.org/wiki/Convex_hull). [Convex hull algorithms](https://en.wikipedia.org/wiki/Convex_hull_algorithms).
 
 A more advanced proposal can be:
 
