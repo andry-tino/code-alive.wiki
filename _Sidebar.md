@@ -6,5 +6,6 @@
         - [Target code parsing](Parsing)
         - [Renderer](Renderer)
             - [Rendering strategies](Rendering-Strategies)
+            - [Rendering API](Rendering-API)
         - [Challenges](Challenges)
     - [Resources](Resources)
