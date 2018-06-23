@@ -14,7 +14,11 @@ A possible representation meeting the requirements can be:
 
 > For the sake of simplicity, cells can be rendered as polyhedra whose surface is transparent and having, at the center, a glowing sphere. The number of vertices is determined by the number of fields the class has. If the class has a number of fields lower than 3, then a sphere is used.
 
-The problem that needs solved is [Algorithms for building convex hulls](https://en.wikipedia.org/wiki/Convex_hull). [Convex hull algorithms](https://en.wikipedia.org/wiki/Convex_hull_algorithms).
+The problems that need solved are:
+
+1. [Algorithms for building convex hulls](https://en.wikipedia.org/wiki/Convex_hull)
+2. [Convex hull algorithms](https://en.wikipedia.org/wiki/Convex_hull_algorithms)
+3. [Creating meshes from points](https://docs.unity3d.com/ScriptReference/Mesh.html)
 
 A more advanced proposal can be:
 
