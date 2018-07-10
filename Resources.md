@@ -6,3 +6,5 @@ This page lists a set of resources for research and learning.
     - [Scripting](https://docs.unity3d.com/Manual/ScriptingConcepts.html)
         - [Absolute beginner coding](https://unity3d.com/learn/tutorials/topics/scripting/coding-unity-absolute-beginner)
 - [Roslyn](https://github.com/dotnet/roslyn)
+- Computational Geometry
+    - [Determine the orientation of 3 vertices](https://www.geeksforgeeks.org/orientation-3-ordered-points/)
