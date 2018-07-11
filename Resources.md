@@ -9,5 +9,6 @@ This page lists a set of resources for research and learning.
 - Computational Geometry
     - [CGAL](https://www.cgal.org/)
         - [Triangulation concepts](https://doc.cgal.org/latest/Triangulation_3/index.html#Triangulation3secintro)
+            - [Triangulation data structures](https://doc.cgal.org/latest/TDS_3/index.html#chapterTDS3)
         - [Springer - CGAL Arrangements and their Applications](https://books.google.dk/books?id=u0CONtnwi9YC&printsec=frontcover#v=onepage&q&f=false)
     - [Determine the orientation of 3 vertices](https://www.geeksforgeeks.org/orientation-3-ordered-points/)
