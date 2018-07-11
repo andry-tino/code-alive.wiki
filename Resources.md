@@ -7,4 +7,6 @@ This page lists a set of resources for research and learning.
         - [Absolute beginner coding](https://unity3d.com/learn/tutorials/topics/scripting/coding-unity-absolute-beginner)
 - [Roslyn](https://github.com/dotnet/roslyn)
 - Computational Geometry
+    - [CGAL](https://www.cgal.org/)
+        - [Springer - CGAL Arrangements and their Applications](https://books.google.dk/books?id=u0CONtnwi9YC&printsec=frontcover#v=onepage&q&f=false)
     - [Determine the orientation of 3 vertices](https://www.geeksforgeeks.org/orientation-3-ordered-points/)
