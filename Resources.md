@@ -7,6 +7,9 @@ This page lists a set of resources for research and learning.
         - [Basics](https://www.youtube.com/watch?v=5ozKp5qC4aA)
     - [Scripting](https://docs.unity3d.com/Manual/ScriptingConcepts.html)
         - [Absolute beginner coding](https://unity3d.com/learn/tutorials/topics/scripting/coding-unity-absolute-beginner)
+        - Instantiating objects via code at runtime
+            - [Prefabs](https://docs.unity3d.com/Manual/Prefabs.html)
+            - [Creating and Destroying GameObjects](https://docs.unity3d.com/Manual/CreateDestroyObjects.html)
 - [Roslyn](https://github.com/dotnet/roslyn)
 - Computational Geometry
     - [CGAL](https://www.cgal.org/)
